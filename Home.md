@@ -14,7 +14,7 @@ Difficulty of training vanilla RNNs: http://www.jmlr.org/proceedings/papers/v28/
 
 LSTMs: http://colah.github.io/posts/2015-08-Understanding-LSTMs/
 
-Gated Recurrent Unit: http://arxiv.org/pdf/1406.1078v3.pdf
+Gated Recurrent Unit (variant of LSTM) : http://arxiv.org/pdf/1406.1078v3.pdf
 
 LSTM Comparisons: http://arxiv.org/pdf/1503.04069.pdf
 
