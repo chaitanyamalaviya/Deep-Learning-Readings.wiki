@@ -4,6 +4,8 @@ Backpropogation: http://colah.github.io/posts/2015-08-Backprop/ ; http://cs231n.
 
 NN from scratch: https://github.com/dennybritz/nn-from-scratch/blob/master/nn-from-scratch.ipynb
 
+Hacker's guide to NN: http://karpathy.github.io/neuralnets/
+
 RNN Tutorial: http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/
 
 RNN Lasagne Tutorial: http://colinraffel.com/talks/hammer2015recurrent.pdf
