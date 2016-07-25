@@ -22,7 +22,5 @@ LSTM Comparisons: http://arxiv.org/pdf/1503.04069.pdf
 
 Solving dependency problem of RNNs using Clockwork RNNs: http://arxiv.org/pdf/1402.3511v1.pdf
 
-Books:
 
-Technical Mathematics with Calculus
 
