@@ -9,3 +9,14 @@ Karpathy RNN Effectiveness: http://karpathy.github.io/2015/05/21/rnn-effectivene
 Difficulty of training vanilla RNNs: http://www.jmlr.org/proceedings/papers/v28/pascanu13.pdf
 
 LSTMs: http://colah.github.io/posts/2015-08-Understanding-LSTMs/
+
+Gated Recurrent Unit: http://arxiv.org/pdf/1406.1078v3.pdf
+
+LSTM Comparisons: http://arxiv.org/pdf/1503.04069.pdf
+
+Solving dependency problem of RNNs using Clockwork RNNs: http://arxiv.org/pdf/1402.3511v1.pdf
+
+Books:
+
+Technical Mathematics with Calculus
+
