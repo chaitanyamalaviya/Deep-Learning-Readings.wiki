@@ -1,26 +1,26 @@
 Welcome to the DeepLearningReadings wiki!
 
-Backpropogation: http://colah.github.io/posts/2015-08-Backprop/ ; http://cs231n.github.io/optimization-2/
+- Backpropogation: http://colah.github.io/posts/2015-08-Backprop/ ; http://cs231n.github.io/optimization-2/
 
-NN from scratch: https://github.com/dennybritz/nn-from-scratch/blob/master/nn-from-scratch.ipynb
+- NN from scratch: https://github.com/dennybritz/nn-from-scratch/blob/master/nn-from-scratch.ipynb
 
-Hacker's guide to NN: http://karpathy.github.io/neuralnets/
+- Hacker's guide to NN: http://karpathy.github.io/neuralnets/
 
-RNN Tutorial: http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/
+- RNN Tutorial: http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/
 
-RNN Lasagne Tutorial: http://colinraffel.com/talks/hammer2015recurrent.pdf
+- RNN Lasagne Tutorial: http://colinraffel.com/talks/hammer2015recurrent.pdf
 
-Karpathy RNN Effectiveness: http://karpathy.github.io/2015/05/21/rnn-effectiveness/
+- Karpathy RNN Effectiveness: http://karpathy.github.io/2015/05/21/rnn-effectiveness/
 
-Difficulty of training vanilla RNNs: http://www.jmlr.org/proceedings/papers/v28/pascanu13.pdf
+- Difficulty of training vanilla RNNs: http://www.jmlr.org/proceedings/papers/v28/pascanu13.pdf
 
-LSTMs: http://colah.github.io/posts/2015-08-Understanding-LSTMs/
+- LSTMs: http://colah.github.io/posts/2015-08-Understanding-LSTMs/
 
-Gated Recurrent Unit (variant of LSTM) : http://arxiv.org/pdf/1406.1078v3.pdf
+- Gated Recurrent Unit (variant of LSTM) : http://arxiv.org/pdf/1406.1078v3.pdf
 
-LSTM Comparisons: http://arxiv.org/pdf/1503.04069.pdf
+- LSTM Comparisons: http://arxiv.org/pdf/1503.04069.pdf
 
-Solving dependency problem of RNNs using Clockwork RNNs: http://arxiv.org/pdf/1402.3511v1.pdf
+- Solving dependency problem of RNNs using Clockwork RNNs: http://arxiv.org/pdf/1402.3511v1.pdf
 
 
 
