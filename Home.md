@@ -32,3 +32,4 @@ Welcome to the DeepLearningReadings wiki!
 
 - CS231n Resources for optimization - http://cs231n.github.io/optimization-2/
 
+- http://neuralnetworksanddeeplearning.com/chap1.html
