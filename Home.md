@@ -24,3 +24,11 @@ Solving dependency problem of RNNs using Clockwork RNNs: http://arxiv.org/pdf/14
 
 
 
+Blogs:
+
+http://colah.github.io/
+
+www.wildml.com
+
+CS231n Resources for optimization - http://cs231n.github.io/optimization-2/
+
