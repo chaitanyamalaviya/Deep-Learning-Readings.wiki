@@ -16,6 +16,8 @@ Welcome to the DeepLearningReadings wiki!
 
 - LSTMs: http://colah.github.io/posts/2015-08-Understanding-LSTMs/
 
+- LSTMs DeepLearning4J Tutorial: http://deeplearning4j.org/lstm.html
+
 - Gated Recurrent Unit (variant of LSTM) : http://arxiv.org/pdf/1406.1078v3.pdf
 
 - LSTM Architecture Comparisons: http://arxiv.org/pdf/1503.04069.pdf
