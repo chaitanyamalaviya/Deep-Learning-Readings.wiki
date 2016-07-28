@@ -3,6 +3,7 @@ Welcome to the DeepLearningReadings wiki!
 
 ***
 
+**General:**
 
 - Backpropogation: http://colah.github.io/posts/2015-08-Backprop/ ; http://cs231n.github.io/optimization-2/
 
@@ -30,6 +31,9 @@ Welcome to the DeepLearningReadings wiki!
 
 - Attention and Memory in Deep Learning: http://www.wildml.com/2016/01/attention-and-memory-in-deep-learning-and-nlp/
 
+
+***
+
 **Vision:**
 
 - Show, Attend and Tell (Image Captioning with Attention Mechanism): http://arxiv.org/pdf/1502.03044v3.pdf
@@ -41,6 +45,8 @@ Welcome to the DeepLearningReadings wiki!
 - Neural Machine Translation by Jointly Learning to Align and Translate: https://arxiv.org/pdf/1409.0473.pdf
 
 
+***
+
 **Blogs**:
 
 - http://colah.github.io/
@@ -51,6 +57,8 @@ Welcome to the DeepLearningReadings wiki!
 
 - http://neuralnetworksanddeeplearning.com/chap1.html
 
+
+***
 
 **Misc.**
 
