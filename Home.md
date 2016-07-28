@@ -24,6 +24,17 @@ Welcome to the DeepLearningReadings wiki!
 
 - Solving dependency problem of RNNs using Clockwork RNNs: http://arxiv.org/pdf/1402.3511v1.pdf
 
+- Attention and Memory in Deep Learning: http://www.wildml.com/2016/01/attention-and-memory-in-deep-learning-and-nlp/
+
+**Vision:**
+
+- Show, Attend and Tell (Image Captioning with Attention Mechanism): http://arxiv.org/pdf/1502.03044v3.pdf
+
+**Machine Translation:**
+
+- Teaching Machines to Read and Comprehend: https://arxiv.org/pdf/1506.03340.pdf
+
+- Neural Machine Translation by Jointly Learning to Align and Translate: https://arxiv.org/pdf/1409.0473.pdf
 
 
 **Blogs**:
