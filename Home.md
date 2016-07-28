@@ -38,6 +38,9 @@ Welcome to the DeepLearningReadings wiki!
 
 - Show, Attend and Tell (Image Captioning with Attention Mechanism): http://arxiv.org/pdf/1502.03044v3.pdf
 
+***
+
+
 **Machine Translation:**
 
 - Teaching Machines to Read and Comprehend: https://arxiv.org/pdf/1506.03340.pdf
