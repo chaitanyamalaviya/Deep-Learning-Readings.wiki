@@ -1,5 +1,9 @@
 Welcome to the DeepLearningReadings wiki!
 
+
+***
+
+
 - Backpropogation: http://colah.github.io/posts/2015-08-Backprop/ ; http://cs231n.github.io/optimization-2/
 
 - NN from scratch: https://github.com/dennybritz/nn-from-scratch/blob/master/nn-from-scratch.ipynb
