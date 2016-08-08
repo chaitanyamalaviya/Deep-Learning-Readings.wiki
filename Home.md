@@ -31,6 +31,7 @@ Welcome to the DeepLearningReadings wiki!
 
 - Attention and Memory in Deep Learning: http://www.wildml.com/2016/01/attention-and-memory-in-deep-learning-and-nlp/
 
+- Neural Machine Translation: https://sites.google.com/site/acl16nmt/?utm_campaign=Revue%20newsletter&utm_medium=Newsletter&utm_source=revue
 
 ***
 
