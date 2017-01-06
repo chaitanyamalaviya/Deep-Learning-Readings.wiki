@@ -33,6 +33,8 @@ Welcome to the DeepLearningReadings wiki!
 
 - Neural Machine Translation: https://sites.google.com/site/acl16nmt/?utm_campaign=Revue%20newsletter&utm_medium=Newsletter&utm_source=revue
 
+- Concrete AI tasks for forecasting
+
 ***
 
 **Vision:**
