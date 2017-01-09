@@ -74,6 +74,7 @@ Welcome to the DeepLearningReadings wiki!
 
 - Knowledge Vault: A Web-Scale Approach to Probabilistic Knowledge Fusion: http://www.cs.ubc.ca/~murphyk/Papers/kv-kdd14.pdf
 
+***
 
 
 **Blogs**:
@@ -85,6 +86,18 @@ Welcome to the DeepLearningReadings wiki!
 - CS231n Resources for optimization - http://cs231n.github.io/optimization-2/
 
 - http://neuralnetworksanddeeplearning.com/chap1.html
+
+***
+
+**Corpus**:
+
+- [Cornell Movie Dialogs](http://www.cs.cornell.edu/~cristian/Cornell_Movie-Dialogs_Corpus.html)
+
+- [ICSI Corpus](https://catalog.ldc.upenn.edu/LDC2004T04)
+
+- [Film Corpus](https://nlds.soe.ucsc.edu/fc2)
+
+***
 
 
 ***
