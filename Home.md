@@ -11,7 +11,7 @@ Welcome to the DeepLearningReadings wiki!
 
 - Hacker's guide to NN: http://karpathy.github.io/neuralnets/
 
-- RNN Tutorial: http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/
+- [RNN Tutorial](http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns)
 
 - RNN Lasagne Tutorial: http://colinraffel.com/talks/hammer2015recurrent.pdf
 
