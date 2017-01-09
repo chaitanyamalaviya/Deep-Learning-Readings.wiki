@@ -50,8 +50,31 @@ Welcome to the DeepLearningReadings wiki!
 
 - Neural Machine Translation by Jointly Learning to Align and Translate: https://arxiv.org/pdf/1409.0473.pdf
 
+***
+
+
+**Dialog Systems:**
+
+- Master Repo: https://github.com/snakeztc/NeuralDialogPapers
+
+- A Diversity-Promoting Objective Function for Neural Conversation Models: https://arxiv.org/pdf/1510.03055v2.pdf
+
+- Deep Reinforcement Learning for Dialogue Generation: https://arxiv.org/pdf/1606.01541.pdf
+
+- Learning through Dialog Interactions: https://arxiv.org/pdf/1612.04936.pdf
+
+- Dialogue Learning with human-in-the-loop: https://arxiv.org/pdf/1611.09823.pdf
 
 ***
+
+
+**Knowledge Bases:**
+
+- Knowledge Graph Identification: http://repository.cmu.edu/cgi/viewcontent.cgi?article=1021&context=machine_learning
+
+- Knowledge Vault: A Web-Scale Approach to Probabilistic Knowledge Fusion: http://www.cs.ubc.ca/~murphyk/Papers/kv-kdd14.pdf
+
+
 
 **Blogs**:
 
