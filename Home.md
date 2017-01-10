@@ -97,6 +97,8 @@ Welcome to the DeepLearningReadings wiki!
 
 - [Film Corpus](https://nlds.soe.ucsc.edu/fc2)
 
+- [LDC](https://online.ldc.upenn.edu/search/)
+
 ***
 
 
