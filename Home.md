@@ -87,6 +87,8 @@ Welcome to the DeepLearningReadings wiki!
 
 - http://neuralnetworksanddeeplearning.com/chap1.html
 
+- http://sebastianruder.com/index.html#open
+
 ***
 
 **Corpus**:
