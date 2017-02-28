@@ -101,6 +101,7 @@ Welcome to the DeepLearningReadings wiki!
 
 - [LDC](https://online.ldc.upenn.edu/search/)
 
+- [Switchboard](https://catalog.ldc.upenn.edu/ldc97s62)
 ***
 
 
